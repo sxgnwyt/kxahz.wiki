@@ -23,3 +23,14 @@ vultr赠送5美元活动地址：[https://www.vultr.com/promo/vps-gaming-servers
 接下来使用xshell连接服务器就行了，xshell大家可以在自己电脑用的安全软件比如360安全卫士的软件管家里自行下载，也可以直接百度xshell下载，下载正版的即可。下载之后安装的时候注意两点即可：安装类型选择“免费为家庭/学校”，语言选择Chinese simplified即简体中文即可。<br><br>
 ![](https://github.com/sxgnwyt/kxahz/blob/master/xshell%E8%BF%9E%E6%8E%A5%E6%9C%8D%E5%8A%A1%E5%99%A8.png)<br>
 接下来这里服务器名称这里随便写，只是个标记，重点是填写服务器IP。然后端口号用默认的22端口就可以（只有搬瓦工不是默认端口，搬瓦工的登录端口在搬瓦工发你的邮件里）。然后点击确定，用户名root密码就是刚才的密码就可以登录了。<br><br>
+### 一键搭建shadowsocksR<br>
+登录VPS之后，复制以下代码，在xshell里右键选择粘贴，然后回车：<br>
+`wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssrmu.sh && chmod +x ssrmu.sh && bash ssrmu.sh`<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E5%BC%80%E5%A7%8B%E5%AE%89%E8%A3%85SSR.png)<br>
+接下来开始安装，首先选择1，然后回车<br>
+要显示的IP和域名，这里什么都不用输入，直接回车<br>
+用户名，这里随便起个名字，然后回车<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E8%AE%BE%E7%BD%AE%E5%8A%A0%E5%AF%86%E6%96%B9%E5%BC%8F.png)<br>
+接下来设置端口，不要用默认的，自己写个数字，建议在3000-30000之间，输入数字之后回车<br>
+接下设置密码，设置好之后回车<br>
+然后设置加密方式，可以输入7或者10或者13，只输入一个即可，然后回车<br><br>
