@@ -41,3 +41,9 @@ vultr赠送5美元活动地址：[https://www.vultr.com/promo/vps-gaming-servers
 禁止的端口这里一般也不用设置，如果是用来玩游戏，不像让用户用来浏览网站，可以输入80，443  这里就什么都不输入直接回车<br><br>
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E7%A1%AE%E8%AE%A4%E5%BC%80%E5%A7%8B%E5%AE%89%E8%A3%85.png)<br>
 然后让确认是否开始安装，输入y  回车，就开始自动安装了<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E5%AE%89%E8%A3%85%E6%88%90%E5%8A%9F.png)<br>
+一般5分钟左右，最多10分钟，出现如图页面，就安装成了。复制上面所有的信息，用txt或者word文档保存好。<br><br>
+### 连接SSR<br><br>
+接下来使用工具链接SSR就可以了。<br>
+windows系统所用工具：[点此下载](https://github.com/sxgnwyt/kxahz/blob/master/Windows%20%E5%AE%A2%E6%88%B7%E7%AB%AFShadowsocksR.zip)<br>
+安卓手机所用工具：[点此下载](https://github.com/sxgnwyt/kxahz/blob/master/%E5%AE%89%E5%8D%93APP%E5%AE%A2%E6%88%B7%E7%AB%AFShadowsocksRapp.zip)
