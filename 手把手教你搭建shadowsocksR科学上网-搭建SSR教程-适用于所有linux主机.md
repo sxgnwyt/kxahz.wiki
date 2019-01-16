@@ -10,4 +10,8 @@ vultr赠送5美元活动地址：[https://www.vultr.com/promo/vps-gaming-servers
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E4%BD%BF%E7%94%A8%E5%BE%AE%E4%BF%A1%E6%88%96%E8%80%85%E6%94%AF%E4%BB%98%E5%AE%9D%E5%85%85%E5%80%BC.png)<br>
 然后在vultr后台左侧点击Billing，可以看到支付方式有支付宝和微信支付，国人用非常方便，这里选择支付宝或者微信，然后选择充值金额，点击下面的Pay with Alipay跳转到相应的支付工具进行支付就可以了。接下来点击后台右侧有一个漂浮的蓝色“+”号，开始创建服务器。<br><br>
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E9%80%89%E6%8B%A9%E6%9C%BA%E6%88%BF.png)
-可以看到目前vultr全球有16个机房，不过想日本机房被用的太狠了，基本没有可用的IP，建议选择美国机房，反正是按小时计费的，可以以后试试看哪个机房适合自己的网络。
+可以看到目前vultr全球有16个机房，不过想日本机房被用的太狠了，基本没有可用的IP，建议选择美国机房，反正是按小时计费的，可以以后试试看哪个机房适合自己的网络。<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E9%80%89%E6%8B%A9%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F.png)<br>
+接下来选择操作系统，使用默认的cnetos7 64位的即可。下面是选择套餐，虽然有月付2.5美元的套餐，不过只有IPv6，我们就选择月付3.5美元的套餐就可以了。<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E5%99%A8.png)<br>
+接下来什么都不用选，直接点击Deploy Now部署服务器<br><br>
