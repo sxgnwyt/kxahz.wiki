@@ -34,3 +34,10 @@ vultr赠送5美元活动地址：[https://www.vultr.com/promo/vps-gaming-servers
 接下来设置端口，不要用默认的，自己写个数字，建议在3000-30000之间，输入数字之后回车<br>
 接下设置密码，设置好之后回车<br>
 然后设置加密方式，可以输入7或者10或者13，只输入一个即可，然后回车<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E4%B8%80%E4%BA%9B%E6%8F%92%E4%BB%B6%E8%AE%BE%E7%BD%AE.png)<br>
+然后设置用户协议插件之类的，这几个意义都不大，都直接回车即可<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E8%AE%BE%E7%BD%AE%E6%80%BB%E6%B5%81%E9%87%8F.png)<br>
+一直回车到这里，设置的用户可使用的总流量上限，这个比较有用，防止流量超标，直接输入数字即可，单位GB不用输入，这里是根据这个套餐输入的500然后直接回车的<br>
+禁止的端口这里一般也不用设置，如果是用来玩游戏，不像让用户用来浏览网站，可以输入80，443  这里就什么都不输入直接回车<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E7%A1%AE%E8%AE%A4%E5%BC%80%E5%A7%8B%E5%AE%89%E8%A3%85.png)<br>
+然后让确认是否开始安装，输入y  回车，就开始自动安装了<br><br>
