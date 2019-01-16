@@ -15,3 +15,5 @@ vultr赠送5美元活动地址：[https://www.vultr.com/promo/vps-gaming-servers
 接下来选择操作系统，使用默认的cnetos7 64位的即可。下面是选择套餐，虽然有月付2.5美元的套餐，不过只有IPv6，我们就选择月付3.5美元的套餐就可以了。<br><br>
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E5%99%A8.png)<br>
 接下来什么都不用选，直接点击Deploy Now部署服务器<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%94%9F%E6%88%90.png)<br>
+然后开始服务器状态是installing，大约四五分钟之后就如图所示安装好系统了，点击VPS名字或者其他按钮就可以查看服务器详情<br><br>
