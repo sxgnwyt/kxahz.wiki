@@ -16,4 +16,10 @@ vultr赠送5美元活动地址：[https://www.vultr.com/promo/vps-gaming-servers
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E5%99%A8.png)<br>
 接下来什么都不用选，直接点击Deploy Now部署服务器<br><br>
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%94%9F%E6%88%90.png)<br>
-然后开始服务器状态是installing，大约四五分钟之后就如图所示安装好系统了，点击VPS名字或者其他按钮就可以查看服务器详情<br><br>
+然后开始服务器状态是installing，大约四五分钟之后就如图所示安装好系统了，点击VPS名字或者其他按钮就可以查看服务器详情，以后每次登录后台，点击左侧的Servers就可看到自己的服务器信息了<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/%E6%9F%A5%E7%9C%8B%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AF%86%E7%A0%81.png)<br>
+点进去查看服务器信息，可以看到系统和IP之类的，点击小眼睛图标，就可以看到服务器密码了。<br><br>
+### 使用xshell连接服务器
+接下来使用xshell连接服务器就行了，xshell大家可以在自己电脑用的安全软件比如360安全卫士的软件管家里自行下载，也可以直接百度xshell下载，下载正版的即可。下载之后安装的时候注意两点即可：安装类型选择“免费为家庭/学校”，语言选择Chinese simplified即简体中文即可。<br><br>
+![](https://github.com/sxgnwyt/kxahz/blob/master/xshell%E8%BF%9E%E6%8E%A5%E6%9C%8D%E5%8A%A1%E5%99%A8.png)<br>
+接下来这里服务器名称这里随便写，只是个标记，重点是填写服务器IP。然后端口号用默认的22端口就可以（只有搬瓦工不是默认端口，搬瓦工的登录端口在搬瓦工发你的邮件里）。然后点击确定，用户名root密码就是刚才的密码就可以登录了。<br><br>
