@@ -1,10 +1,11 @@
 # 前言
 本教程适用于所有基于linux系统的服务器，但是如果是新手用户，建议使用vultr。<br>
-最大原因：vultr是目前唯一一家可以随意换IP的商家。如果IP被封，直接删除服务器再开服务器就是新IP了。vultr按小时计费，有IPv4的套餐最低3.5美元一个月，不过并不是这么贵，因为vultr充值就赠送5美元，后台分享推特再赠送3美元。<br>
-vultr赠送5美元活动地址：[https://www.vultr.com/promo/vps-gaming-servers/?ref=6875691](https://www.vultr.com/promo/vps-gaming-servers/?ref=6875691) <br>
+最大原因：vultr是目前唯一一家可以随意换IP的商家。如果IP被封，直接删除服务器再开服务器就是新IP了。vultr按小时计费，有IPv4的套餐最低3.5美元一个月，不过并不是这么贵，因为vultr充值就赠送50美元，后台分享推特再赠送3美元。<br>
+vultr赠送50美元活动地址：[https://www.vultr.com/?ref=7770944-4F](https://www.vultr.com/?ref=7770944-4F) <br>
 支持支付宝和微信支付，非常适合国人用户。建议先用微信支付一次获得赠送的5美元，下次重装系统或者换电脑，用不同的邮箱不同的支付方式再注册。 <br>
 ### vultr注册及开通VPS<br>
-首先点击[https://www.vultr.com/promo/vps-gaming-servers/?ref=6875691](https://www.vultr.com/promo/vps-gaming-servers/?ref=6875691)进入活动页面 <br><br>
+首先点击[https://www.vultr.com/?ref=7770944-4F](https://www.vultr.com/?ref=7770944-4F)
+进入活动页面 <br><br>
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E6%B3%A8%E5%86%8Cvultr%E5%B8%90%E5%8F%B7.png)<br>
 然后输入邮箱和密码，邮箱使用国内邮箱也可以，密码不能小于十位，而且必须是大写字母+小写字母+数字的组合。输入好之后点击Create  Account按钮。这时候注册的邮箱会收到一封验证邮件（有时候验证邮箱也会跑到邮件垃圾箱)，点击里面的验证按钮，就会跳转到vultr后台，然后再登录就可以了。<br><br>
 ![](https://github.com/sxgnwyt/kxahz/blob/master/%E4%BD%BF%E7%94%A8%E5%BE%AE%E4%BF%A1%E6%88%96%E8%80%85%E6%94%AF%E4%BB%98%E5%AE%9D%E5%85%85%E5%80%BC.png)<br>
